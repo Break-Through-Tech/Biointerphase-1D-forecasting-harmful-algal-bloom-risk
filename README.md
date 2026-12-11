@@ -9,8 +9,8 @@
 | Anjola Fajemisin | Jolie-png |
 | Adriana Caraeni | AdrianaCaraeni |  
 | Chime Lhamo Gurung | chime08 |
-| Amenuveve Tsetse | aktsetse |  |
-| An Nguyen | thanhan1612 |  |
+| Amenuveve Tsetse | aktsetse |  
+| An Nguyen | thanhan1612 | 
 
 ### Project Challenge Advisor: Mia Maksin, Biointerphase  
 ### Project Coach: Eric Bayless, Break Through Tech
@@ -285,7 +285,7 @@ No specific open-source license has been assumed.
 - [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/) — red tide monitoring and cell count data.
 - [Mote Marine Laboratory](https://mote.org/) — marine environmental observations.
 - [Break Through Tech](https://www.breakthroughtech.org/) — AI Studio program.
-- Project materials: `Biointerphase_D_project.ipynb` and `BioInterphaseD Final Presentation - BTT.pptx`.
+- Project materials: `/BiointerphaseDNotebook.ipynb` and `BioInterphaseD Final Presentation - BTT.pptx`.
 - [Download Presentation (PPTX)](./BioInterphaseDFinal_Presentation.pptx)
 ---
 
