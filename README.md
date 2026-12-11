@@ -42,14 +42,14 @@ Repository access may be required.
 
 ### 2. Open the notebook
 
-Open `final_copy_of_Biointerphase_D_Datasets.ipynb` in [Google Colab](https://colab.research.google.com/). Upload the notebook if it is not already available in the repository.
+Open `BiointerphaseDNotebook.ipynb` in Google Colab. Upload the notebook if it is not already available in the repository.
 
 ### 3. Install dependencies
 
 Run the following in a Colab code cell if these packages are not already installed:
 
 ```python
-%pip install numpy pandas matplotlib scikit-learn lightgbm shap joblib
+pip install numpy pandas matplotlib scikit-learn lightgbm shap joblib
 ```
 
 ### 4. Configure data access
