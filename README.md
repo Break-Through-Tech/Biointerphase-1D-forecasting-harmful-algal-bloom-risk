@@ -285,10 +285,8 @@ No specific open-source license has been assumed.
 - [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/) — red tide monitoring and cell count data.
 - [Mote Marine Laboratory](https://mote.org/) — marine environmental observations.
 - [Break Through Tech](https://www.breakthroughtech.org/) — AI Studio program.
-- [Download Presentation (PPTX)](./presentation.pptx)
-
 - Project materials: `Biointerphase_D_project.ipynb` and `BioInterphaseD Final Presentation - BTT.pptx`.
-- [Download Presentation (PPTX)](./BioInterphase-Final-Presentation-BTT.pptx)
+- [Download Presentation (PPTX)](./BioInterphaseDFinal_Presentation.pptx)
 ---
 
 ## 🙏 **Acknowledgements** (Optional but encouraged)
